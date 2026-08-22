@@ -9,6 +9,8 @@ dist/
 .env.local
 .env.signing
 .gstack/
+test-results/
+playwright-report/
 
 # signing / notarization secrets — NEVER commit these
 *.p8
